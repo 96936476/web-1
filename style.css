@@ -1,0 +1,202 @@
+
+
+/* CSS Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+
+
+/* CSS Variables */
+
+
+:root{
+    --navbar--height: 59px;
+
+
+}
+
+
+
+/*Navigation Bar*/
+
+#navbar{
+    display: flex;
+    align-items: center;
+
+}
+
+
+
+/* Navigation Bar:logo and image*/
+
+#logo{
+    
+    margin: 10px 34px;
+
+}
+
+
+#logo img{
+    height: 59px;
+     margin: 3px 6px;
+    
+}
+
+
+/* Navigation Bar: List Styling */
+
+#navbar {
+    background-color: rgb(108, 104, 104);
+}
+
+
+#navbar ul{
+    display: flex;
+
+}
+
+#navbar ::before{
+    content: "";
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1; 
+
+}
+
+
+
+#navbar li{
+    /*color: white;*/
+    list-style: none;
+    font-size: 1.3rem;
+
+}
+
+
+#navbar li a{
+    color: white;
+    display: block;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+
+
+
+#navbar li a:hover{
+    background-color: white;
+    color: rgba(10, 10, 10, 0.663);
+    transition: 0.3s;
+}
+
+
+#home{
+    display: flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+#home::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: url('https://static.vecteezy.com/system/resources/previews/040/986/494/non_2x/ai-generated-cutlery-setting-on-a-restaurant-table-advertising-foodgraphy-photo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+#home h1{
+    color: white;
+    text-align: center;
+}
+
+/*Sevices center*/
+
+#services{
+    margin: 34px;
+    display: flex;
+
+}
+
+
+#services{}
+
+
+
+#services .box{
+    border: 2px solid brown;
+}
+
+#services .box img{
+    height: 156px;
+    margin: auto;
+    display: block;
+}
+
+
+/*Utility classes*/
+
+.h-primary{
+    font-size: 3.5rem;
+    padding: 12px; 
+}
+
+
+.h-secondary{
+    font-size: 2.8rem;
+    padding: 12px; 
+}
+
+
+.btn{
+    padding: 6px 20px;
+    border: 2px solid white;
+    background-color: brown;
+    color: white;
+    margin: 17px;
+    font-size: 1.4rem;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+
+
+
+
+.center{
+    text-align: center;
+
+
+}
+
+
+
+header{
+    border: solidgreen 20px;
+}
+
+
+
+
+
+
